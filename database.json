@@ -1,0 +1,18 @@
+{
+    "expense": [
+        {
+            "ID": 1,
+            "description": "on grocery",
+            "category": "grocery",
+            "amount": 670.0,
+            "month": "july"
+        },
+        {
+            "ID": 2,
+            "description": "spended on clothes",
+            "category": "clothes",
+            "amount": 2000.0,
+            "month": "may"
+        }
+    ]
+}
